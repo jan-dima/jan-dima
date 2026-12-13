@@ -8,6 +8,7 @@ MSc Financial Engineering student at EPFL, with a BSc in Mechanical Engineering.
 - [Does the simulated market move like the real one?](https://github.com/jan-dima/market-scenarios): a stylized-facts scorecard and an out-of-sample backtest for whole-market scenario generators.
 
 **Tools:** Python (pandas, NumPy, statsmodels, arch), MATLAB, R, LaTeX
+
 **Languages:** Spanish, Italian, Catalan (native) · French, English · basic German
 
 [LinkedIn](https://www.linkedin.com/in/jan-diaz-mangas-907771427) · jan.diazmangas@epfl.ch
